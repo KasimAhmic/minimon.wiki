@@ -24,7 +24,24 @@ The `@ahmic/minimon-client` package contains the React web app that displays the
 The `@ahmic/minimon-server` package contains the Nest server that handles retrieving system vitals and exposing them via RESTful endpoints, as well as serving up the compiled version of client package. System vitals are retrieved using the `systeminformation` package and are served up using `fastify` via the `@nestjs/platform-fastify` package. The compiled version of the client is included in the server build during the build process as a Nest "asset" and is served up with the `@fastify/static` package.
 
 # Code Style
-TODO: Finish
+Minimon uses Prettier for code formatting and the style is defined in the `.prettierrc` file at the project root. The version as of July 31, 2022 is below:
+
+```json
+{
+  "arrowParens": "always",
+  "bracketSpacing": true,
+  "endOfLine": "lf",
+  "jsxSingleQuote": true,
+  "printWidth": 110,
+  "singleQuote": true,
+  "semi": true,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "useTabs": false
+}
+```
+
+Ideally, Prettier should be configured to run whenever you save a file so that there is no guess work. If you are unable to do so, Prettier will still run as a pre-commit hook.
 
 # Linting
 TODO: Finish

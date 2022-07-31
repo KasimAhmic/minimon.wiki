@@ -61,3 +61,10 @@ TODO: Finish
 
 # Performance
 TODO: Finish
+
+# Reference Material
+
+- [Nest Documentation](https://docs.nestjs.com/)
+- [React Documentation](https://reactjs.org/docs/getting-started.html)
+- [systeminformation Documentation](https://systeminformation.io/gettingstarted.html)
+- [Fastify Documentation](https://www.fastify.io/docs/latest/)

@@ -5,3 +5,6 @@ Minimon is a lightweight system monitor that enables you to view your system's v
 
 # Installation
 TODO: Finish
+
+# Customization
+TODO: Finish

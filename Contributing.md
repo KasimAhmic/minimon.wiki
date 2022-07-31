@@ -9,13 +9,13 @@ Minimon is a monorepo comprised of three primary packages:
 - `@ahmic/minimon-server`
 
 ## Minimon Core
-The `@ahmic/minimon-core` package contains all the types and constants that are shared between the `@ahmic/minimon-client` and `@ahmic/minimon-server` packages. Since it’s primarily just types, the package is built with tsc as it provides good enough build performance.
+The `@ahmic/minimon-core` package contains all the types and constants that are shared between the `@ahmic/minimon-client` and `@ahmic/minimon-server` packages. Since it’s primarily just types, the package is built with `tsc` as it provides good enough build performance.
 
 ## Minimon Client
 The `@ahmic/minimon-client` package contains the React web app that displays the data being streamed from the server. The package was bootstrapped with `react-scripts` and then the build process was overridden with `@craco/craco` to use `esbuild` for much higher build performance.
 
 ## Minimon Server
-TODO: Finsih
+The `@ahmic/minimon-server` package contains the Nest server that handles retrieving system vitals and exposing them via RESTful endpoints, as well as serving up the compiled version of client package. System vitals are retrieved using the `systeminformation` package and are served up using `fastify` via the `@nestjs/platform-fastify` package. The compiled version of the client is included in the server build during the build process as a Nest "asset" and is served up with the `@fastify/static` package.
 
 # Code Style
 TODO: Finish

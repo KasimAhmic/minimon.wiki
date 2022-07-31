@@ -1,3 +1,13 @@
+# Getting Started
+Contributing to Minimon works the same as most other projects; clone, initialize, run, commit.
+
+1. Clone the repo
+   - `https://github.com/KasimAhmic/minimon.git`
+2. Initialize the project
+   - `yarn run init`
+3. Start the project in dev mode
+   - `yarn start`
+
 # IDE Setup
 There are no real IDE setup requirements though I will ask that you install/enable code formatters and code linters, specifically Prettier and ESLint. Git hooks have been added to the project that should cover you when you push a commit though some extra safety checks couldn’t hurt.
 

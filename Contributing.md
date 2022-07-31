@@ -1,6 +1,12 @@
 # IDE Setup
 There are no real IDE setup requirements though I will ask that you install/enable code formatters and code linters, specifically Prettier and ESLint. Git hooks have been added to the project that should cover you when you push a commit though some extra safety checks couldn’t hurt.
 
+## VS Code
+There is a `.vscode` folder at the root of the project that contains some basic configuration options for VS Code. It will recommend a handful of extensions such as ESLint and Prettier and will configure Prettier to run on save.
+
+## JetBrains IntelliJ IDEA and WebStorm
+I'm not sure how to include the `.idea` folder in the project so I've opted to leave it out. The JetBrains IDE's have good defaults so you should be good to go out of the box with the exception of Prettier which is a plugin you'll have to install via their plugin store. If anyone knows of a good way to include the `.idea` folder, please feel free to send a PR!
+
 # Project Overview
 Minimon is a monorepo comprised of three primary packages:
 

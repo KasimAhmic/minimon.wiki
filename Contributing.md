@@ -36,8 +36,6 @@ The `@ahmic/minimon-server` package contains the Nest server that handles retrie
 # Code Style
 Minimon uses Prettier for code formatting and the style is defined in the `.prettierrc` file at the project root. The version as of July 31, 2022 is below:
 
-https://github.com/KasimAhmic/minimon/blob/f85386ac9ee319687b7d2f92ab0c54cbe2148ddf/.prettierrc#L1-L12
-
 ```json
 {
   "arrowParens": "always",

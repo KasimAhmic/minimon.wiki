@@ -41,3 +41,8 @@ Product links:
 - Raspberry Pi: https://www.raspberrypi.com/products/
 - HyperPixel 4.0: https://shop.pimoroni.com/products/hyperpixel-4?variant=12569485443155
 
+# iOS Devices
+TODO: Finish this section
+
+# Android Devices
+TODO: Finish this section

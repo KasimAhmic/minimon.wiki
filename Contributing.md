@@ -25,7 +25,7 @@ Minimon is a monorepo comprised of three primary packages:
 - `@ahmic/minimon-server`
 
 ## Minimon Core
-The `@ahmic/minimon-core` package contains all the types and constants that are shared between the `@ahmic/minimon-client` and `@ahmic/minimon-server` packages. Since it’s primarily just types, the package is built with `tsc` as it provides good enough build performance.
+The `@ahmic/minimon-core` package contains all the types, constants, and utility functions that are shared between the `@ahmic/minimon-client` and `@ahmic/minimon-server` packages. It is built with `esbuild` via `rollup` and type checking is done with `dts`.
 
 ## Minimon Client
 The `@ahmic/minimon-client` package contains the React web app that displays the data being streamed from the server. The package was bootstrapped with `react-scripts` and then the build process was overridden with `@craco/craco` to use `esbuild` for much higher build performance.

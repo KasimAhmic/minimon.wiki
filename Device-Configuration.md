@@ -1,3 +1,5 @@
+# 
+
 # Raspberry Pi with HyperPixel 4.0
 
 The ideal configuration for Minimon is Raspberry Pi with a HyperPixel 4.0 attached to it. Modern versions of Raspberry Pi OS already have the HyperPixel drivers embedded so after flashing the OS, in the `config.txt` you need to configure it like so:
@@ -54,13 +56,25 @@ Websites visited on iOS Safari can be saved to the home screen and accessed outs
 5. Tap "Add" `Figure 3`
 6. Find Minimon on your home screen and open it `Figure 4`
 
+Click the images below to see larger versions.
+
 <div align="center">
-<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_1.png" title="Figure 1" width="200px" />
-<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_2.png" title="Figure 2" width="200px" />
-<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_3.png" title="Figure 3" width="200px" />
-<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_4.png" title="Figure 4" width="200px" />
+  <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_1.png">
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_1.png" title="Figure 1" width="150px" />
+  </a>
+  <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_2.png">
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_2.png" title="Figure 2" width="150px" />
+  </a>
+  <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_3.png">
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_3.png" title="Figure 3" width="150px" />
+  </a>
+  <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_4.png">
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_4.png" title="Figure 4" width="150px" />
+  </a>
 <br />
-<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" height="250px" />
+  <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png">
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" height="250px" />
+  </a>
 </div>
 
 ## Notes

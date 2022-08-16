@@ -71,9 +71,11 @@ Click the images below to see larger versions.
   <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_4.png">
     <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_4.png" title="Figure 4" width="150px" />
   </a>
-<br />
+
+  <br />
+
   <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png">
-    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" height="250px" />
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" height="200px" />
   </a>
 </div>
 

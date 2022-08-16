@@ -75,7 +75,7 @@ Click the images below to see larger versions.
   <br />
 
   <a href="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png">
-    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" height="200px" />
+    <img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" />
   </a>
 </div>
 

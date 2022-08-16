@@ -42,7 +42,31 @@ Product links:
 - HyperPixel 4.0: https://shop.pimoroni.com/products/hyperpixel-4?variant=12569485443155
 
 # iOS Devices
-TODO: Finish this section
+
+Websites visited on iOS Safari can be saved to the home screen and accessed outside of the browser in a similar way as native iOS apps. This has the benefit of hiding the browser UI elements such as the URL bar, navigation buttons, etc.
+
+## Instructions
+
+1. Navigate to the IP address of the machine hosting Minimon `Figure 1`
+2. Tap the share button at the bottom of the screen `Figure 1`
+3. Select "Add to Home Screen" `Figure 2`
+4. Choose a name or leave the default `Figure 3`
+5. Tap "Add" `Figure 3`
+6. Find Minimon on your home screen and open it `Figure 4`
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_1.png" title="Figure 1" width="200px" />
+<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_2.png" title="Figure 2" width="200px" />
+<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_3.png" title="Figure 3" width="200px" />
+<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_4.png" title="Figure 4" width="200px" />
+<br />
+<img src="https://raw.githubusercontent.com/KasimAhmic/minimon/main/assets/wiki/ios-setup/step_5.png" height="250px" />
+</div>
+
+## Notes
+
+1. Currently, I'm unable to find a way to hide the home bar on iPhone X's and newer. This is pretty unfortunate as it covers up the label text of one or more dials. One suggestion is to adjust the font size of the labels or adjust the sizes of dials to accommodate it. If anyone has any ideas on how I can hide it, please reach out in the Discussions section or better yet, open a PR!
+2. Apple's implementation of PWA's is pretty lacking so there's a chance you'll experience odd behavior as a result. If you encounter anything out of the ordinary, please open and issue and I will try my best to help.
 
 # Android Devices
 TODO: Finish this section
